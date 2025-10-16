@@ -1,0 +1,2 @@
+# zama
+is best
